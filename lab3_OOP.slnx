@@ -1,0 +1,10 @@
+<Solution>
+  <Configurations>
+    <Platform Name="Any CPU" />
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Lab3_CRM/Lab3_CRM.csproj" Id="05e6962a-c973-4395-a35b-1cc0173eae0a" />
+  <Project Path="Lab3_CRM_Tests/Lab3_CRM_Tests.csproj" Id="aa8fa6d0-f59f-4c23-a89c-f2fa9856bba4" />
+  <Project Path="lab3_OOP/lab3_OOP.vcxproj" Id="ffc02a47-f0de-432b-b16f-819ca9e260f0" />
+</Solution>
